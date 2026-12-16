@@ -17562,3 +17562,7 @@
 {"ts": "2026-12-16T04:05:41+00:00", "site": "taxnieruchomosci", "region": "github-actions", "up": true, "status": 200, "ms": 2972.4, "error": null, "tls_days": 123.8, "dns_ms": 51.3}
 {"ts": "2026-12-16T04:05:41+00:00", "site": "alstrategika", "region": "github-actions", "up": true, "status": 200, "ms": 281.6, "error": null, "tls_days": 170.8, "dns_ms": 76.8}
 {"ts": "2026-12-16T04:05:41+00:00", "site": "fratellolab", "region": "github-actions", "up": true, "status": 200, "ms": 233.1, "error": null, "tls_days": 78.2, "dns_ms": 168.2}
+{"ts": "2026-12-16T04:10:59+00:00", "site": "kuponradar", "region": "github-actions", "up": false, "status": null, "ms": null, "error": "ConnectError", "tls_days": null, "dns_ms": 193.2}
+{"ts": "2026-12-16T04:10:59+00:00", "site": "taxnieruchomosci", "region": "github-actions", "up": true, "status": 200, "ms": 763.0, "error": null, "tls_days": 123.8, "dns_ms": 35.3}
+{"ts": "2026-12-16T04:10:59+00:00", "site": "alstrategika", "region": "github-actions", "up": true, "status": 200, "ms": 227.6, "error": null, "tls_days": 170.8, "dns_ms": 67.6}
+{"ts": "2026-12-16T04:10:59+00:00", "site": "fratellolab", "region": "github-actions", "up": true, "status": 200, "ms": 232.9, "error": null, "tls_days": 78.2, "dns_ms": 196.2}
